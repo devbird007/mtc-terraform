@@ -47,4 +47,9 @@ Full type story per stage: [[type-system]] (verified pipeline table).
 - github_repository → clone-urls output → root output repo-info + deploy-key for_each
 - module.repos is a REAL map (for_each instance collection) - one of the few native maps here. See [[type-system]].
 
-Graph: `terraform graph | dot -Tpng > graph.png` (already in repo root).
+Graph: 
+```
+terraform graph | dot -Tpng > graph.png
+tf graph -type=plan | dot -Tpng > graph.png
+```
+Already in repo root.

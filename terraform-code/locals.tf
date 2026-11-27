@@ -13,7 +13,7 @@ locals {
     frontend = {
       lang     = "javascript",
       filename = "main.js",
-      pages    = true
+      pages    = false
     }
   }
 }
