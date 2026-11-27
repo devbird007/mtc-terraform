@@ -3,13 +3,3 @@ variable "github_token" {
   type        = string
   sensitive   = true
 }
-
-variable "deploy_key" {
-  type    = bool
-  default = false
-}
-
-variable "environments" {
-  type    = set(string)
-  default = ["dev", "prod"]
-}
