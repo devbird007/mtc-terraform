@@ -1,0 +1,65 @@
+[0m[1mlocal_file.repos: Refreshing state... [id=5a4731f96d3e8a1b49f87a13289c84cd53ab76ea][0m
+[0m[1mmodule.repos["dev"].data.github_user.current: Reading...[0m[0m
+[0m[1mmodule.repos["prod"].data.github_user.current: Reading...[0m[0m
+[0m[1mmodule.repos["dev"].github_repository.mtc_repo["infra"]: Refreshing state... [id=mtc-infra-dev][0m
+[0m[1mmodule.repos["dev"].github_repository.mtc_repo["backend"]: Refreshing state... [id=mtc-backend-dev][0m
+[0m[1mmodule.repos["prod"].github_repository.mtc_repo["infra"]: Refreshing state... [id=mtc-infra-prod][0m
+[0m[1mmodule.repos["prod"].github_repository.mtc_repo["backend"]: Refreshing state... [id=mtc-backend-prod][0m
+[0m[1mmodule.repos["dev"].github_repository.mtc_repo["frontend"]: Refreshing state... [id=mtc-frontend-dev][0m
+[0m[1mmodule.repos["prod"].github_repository.mtc_repo["frontend"]: Refreshing state... [id=mtc-frontend-prod][0m
+[0m[1mmodule.repos["prod"].github_repository_pages.mtc_repo_hosting["frontend"]: Refreshing state... [id=1276198585][0m
+[0m[1mmodule.repos["prod"].github_repository_file.main["infra"]: Refreshing state... [id=mtc-infra-prod:main.tf:main][0m
+[0m[1mmodule.repos["dev"].github_repository_file.main["frontend"]: Refreshing state... [id=mtc-frontend-dev:main.js:main][0m
+[0m[1mmodule.repos["prod"].github_repository_file.main["frontend"]: Refreshing state... [id=mtc-frontend-prod:main.js:main][0m
+[0m[1mmodule.repos["prod"].github_repository_file.main["backend"]: Refreshing state... [id=mtc-backend-prod:main.py:main][0m
+[0m[1mmodule.repos["dev"].github_repository_file.main["infra"]: Refreshing state... [id=mtc-infra-dev:main.tf:main][0m
+[0m[1mmodule.repos["dev"].github_repository_file.main["backend"]: Refreshing state... [id=mtc-backend-dev:main.py:main][0m
+[0m[1mmodule.repos["prod"].data.github_user.current: Read complete after 7s [id=100073682][0m
+[0m[1mmodule.repos["dev"].data.github_user.current: Read complete after 8s [id=100073682][0m
+[0m[1mmodule.repos["dev"].github_repository_file.readme["backend"]: Refreshing state... [id=mtc-backend-dev:README.md:main][0m
+[0m[1mmodule.repos["prod"].github_repository_file.readme["infra"]: Refreshing state... [id=mtc-infra-prod:README.md:main][0m
+[0m[1mmodule.repos["dev"].github_repository_file.readme["infra"]: Refreshing state... [id=mtc-infra-dev:README.md:main][0m
+[0m[1mmodule.repos["prod"].github_repository_file.readme["frontend"]: Refreshing state... [id=mtc-frontend-prod:README.md:main][0m
+[0m[1mmodule.repos["dev"].github_repository_file.readme["frontend"]: Refreshing state... [id=mtc-frontend-dev:README.md:main][0m
+[0m[1mmodule.repos["prod"].github_repository_file.readme["backend"]: Refreshing state... [id=mtc-backend-prod:README.md:main][0m
+[0m[1mmodule.repos["prod"].terraform_data.repo-clone["backend"]: Refreshing state... [id=66746bd2-d67b-621a-e54b-179103bbf2a3][0m
+[0m[1mmodule.repos["prod"].terraform_data.repo-clone["frontend"]: Refreshing state... [id=7e4d7a55-607b-e23a-9f85-72a7476b98b3][0m
+[0m[1mmodule.repos["dev"].terraform_data.repo-clone["frontend"]: Refreshing state... [id=d2c9f483-1bbb-ecf1-b32e-914ab036a58e][0m
+[0m[1mmodule.repos["dev"].terraform_data.repo-clone["infra"]: Refreshing state... [id=a4af4a4f-bf1c-64ea-a4a0-baa8bedd74b5][0m
+[0m[1mmodule.repos["prod"].terraform_data.repo-clone["infra"]: Refreshing state... [id=df759553-5bbc-16b0-d9c4-a0ae78ffc3bf][0m
+[0m[1mmodule.repos["dev"].terraform_data.repo-clone["backend"]: Refreshing state... [id=f14f96ac-873c-e5ad-82a7-7e2caa5d114b][0m
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+[31m-[0m/[32m+[0m destroy and then create replacement[0m
+
+Terraform will perform the following actions:
+
+[1m  # local_file.repos[0m must be [1m[31mreplaced[0m
+[0m[31m-[0m/[32m+[0m[0m resource "local_file" "repos" {
+      [33m~[0m[0m content              = jsonencode(
+          [33m~[0m[0m {
+              [33m~[0m[0m frontend = {
+                  [33m~[0m[0m pages    = true [33m->[0m[0m false
+                    [90m# (2 unchanged attributes hidden)[0m[0m
+                }
+                [90m# (2 unchanged attributes hidden)[0m[0m
+            } [31m# forces replacement[0m[0m
+        )
+      [33m~[0m[0m content_base64sha256 = "wcTTRcLbJUTXt40EdqH8S3XqyGTAuZWuEVysH1j5O/A=" -> (known after apply)
+      [33m~[0m[0m content_base64sha512 = "hFve/6eVovpPZn28TyoKmZUM05PqIGwRSMt+Cf7+VNgLU+7O3RlH7OSIfDJlinaKW4CI44W0s5U5DutaylditQ==" -> (known after apply)
+      [33m~[0m[0m content_md5          = "0aec17a567f4f55f33bb7c6a796654c1" -> (known after apply)
+      [33m~[0m[0m content_sha1         = "5a4731f96d3e8a1b49f87a13289c84cd53ab76ea" -> (known after apply)
+      [33m~[0m[0m content_sha256       = "c1c4d345c2db2544d7b78d0476a1fc4b75eac864c0b995ae115cac1f58f93bf0" -> (known after apply)
+      [33m~[0m[0m content_sha512       = "845bdeffa795a2fa4f667dbc4f2a0a99950cd393ea206c1148cb7e09fefe54d80b53eecedd1947ece4887c32658a768a5b8088e385b4b395390eeb5aca5762b5" -> (known after apply)
+      [33m~[0m[0m id                   = "5a4731f96d3e8a1b49f87a13289c84cd53ab76ea" -> (known after apply)
+        [90m# (3 unchanged attributes hidden)[0m[0m
+    }
+
+[1mPlan:[0m 1 to add, 0 to change, 1 to destroy.
+[0m[90m
+─────────────────────────────────────────────────────────────────────────────[0m
+
+Note: You didn't use the -out option to save this plan, so Terraform can't
+guarantee to take exactly these actions if you run "terraform apply" now.
+Releasing state lock. This may take a few moments...
