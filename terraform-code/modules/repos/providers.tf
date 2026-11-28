@@ -12,5 +12,10 @@ terraform {
   }
 }
 
+provider "github" {
+  owner = "devbird007"
+  token = var.github_token
+}
+
 provider "random" {
 }
